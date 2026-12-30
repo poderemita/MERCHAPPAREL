@@ -1,0 +1,80 @@
+{
+  "name": "Printful",
+  "aliases": [],
+  "sources": [
+    "https://help.printful.com/hc/en-us/articles/50264019148177-How-should-I-prepare-my-print-file-for-the-best-results"
+  ],
+  "scope": "General guidance only. Verify each SKU, variant and placement.",
+  "formats": [
+    "PNG",
+    "JPEG"
+  ],
+  "resolution": "Most clothing 150 DPI or higher. Fine or small prints may need 300.",
+  "color": "sRGB",
+  "background": "Use PNG when transparency is needed.",
+  "limits": "File library up to 200 MB and 20000 x 20000 px. Confirm actual print area separately.",
+  "methods_to_check": [
+    "DTG",
+    "AOP",
+    "embroidery"
+  ],
+  "route": "Catalog product > File guidelines and template > Design Maker placement.",
+  "evidence": {
+    "formats": {
+      "source": "https://help.printful.com/hc/en-us/articles/50264019148177-How-should-I-prepare-my-print-file-for-the-best-results",
+      "checked": "2026-12-30",
+      "scope": "General guidance only",
+      "stage": "export",
+      "unit": "text",
+      "exceptions": []
+    },
+    "resolution": {
+      "source": "https://help.printful.com/hc/en-us/articles/50264019148177-How-should-I-prepare-my-print-file-for-the-best-results",
+      "checked": "2026-12-30",
+      "scope": "General guidance only",
+      "stage": "export",
+      "unit": "DPI",
+      "exceptions": []
+    },
+    "color": {
+      "source": "https://help.printful.com/hc/en-us/articles/50264019148177-How-should-I-prepare-my-print-file-for-the-best-results",
+      "checked": "2026-12-30",
+      "scope": "General guidance only",
+      "stage": "export",
+      "unit": "text",
+      "exceptions": []
+    },
+    "background": {
+      "source": "https://help.printful.com/hc/en-us/articles/50264019148177-How-should-I-prepare-my-print-file-for-the-best-results",
+      "checked": "2026-12-30",
+      "scope": "General guidance only",
+      "stage": "export",
+      "unit": "text",
+      "exceptions": []
+    },
+    "limits": {
+      "source": "https://help.printful.com/hc/en-us/articles/50264019148177-How-should-I-prepare-my-print-file-for-the-best-results",
+      "checked": "2026-12-30",
+      "scope": "General guidance only",
+      "stage": "library",
+      "unit": "MB and px",
+      "exceptions": []
+    },
+    "methods_to_check": {
+      "source": "https://help.printful.com/hc/en-us/articles/50264019148177-How-should-I-prepare-my-print-file-for-the-best-results",
+      "checked": "2026-12-30",
+      "scope": "General guidance only",
+      "stage": "catalog",
+      "unit": "text",
+      "exceptions": []
+    },
+    "route": {
+      "source": "https://help.printful.com/hc/en-us/articles/50264019148177-How-should-I-prepare-my-print-file-for-the-best-results",
+      "checked": "2026-12-30",
+      "scope": "General guidance only",
+      "stage": "catalog",
+      "unit": "text",
+      "exceptions": []
+    }
+  }
+}

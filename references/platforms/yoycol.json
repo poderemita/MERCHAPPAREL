@@ -1,0 +1,78 @@
+{
+  "name": "Yoycol",
+  "aliases": [],
+  "sources": [
+    "https://www.yoycol.com/helpcenter/2/48/What-print-files-does-Yoycol-required"
+  ],
+  "scope": "General guidance only. Verify each SKU, variant and placement.",
+  "formats": [
+    "PNG",
+    "JPEG"
+  ],
+  "resolution": "150 DPI for most items. Small details may require more.",
+  "color": null,
+  "background": null,
+  "limits": "30000 px per side. 20 MB AFTER supplier compression, confirm in designer.",
+  "methods_to_check": [
+    "AOP"
+  ],
+  "route": "Open specific product, size guide and design editor. Match downloaded pieces to selected size and cut.",
+  "evidence": {
+    "formats": {
+      "source": "https://www.yoycol.com/helpcenter/2/48/What-print-files-does-Yoycol-required",
+      "checked": "2026-12-30",
+      "scope": "General guidance only",
+      "stage": "export",
+      "unit": "text",
+      "exceptions": []
+    },
+    "resolution": {
+      "source": "https://www.yoycol.com/helpcenter/2/48/What-print-files-does-Yoycol-required",
+      "checked": "2026-12-30",
+      "scope": "General guidance only",
+      "stage": "export",
+      "unit": "DPI",
+      "exceptions": []
+    },
+    "color": {
+      "source": "https://www.yoycol.com/helpcenter/2/48/What-print-files-does-Yoycol-required",
+      "checked": "2026-12-30",
+      "scope": "Unknown, verify per product",
+      "stage": "export",
+      "unit": "text",
+      "exceptions": []
+    },
+    "background": {
+      "source": "https://www.yoycol.com/helpcenter/2/48/What-print-files-does-Yoycol-required",
+      "checked": "2026-12-30",
+      "scope": "Unknown, verify per product",
+      "stage": "export",
+      "unit": "text",
+      "exceptions": []
+    },
+    "limits": {
+      "source": "https://www.yoycol.com/helpcenter/2/48/What-print-files-does-Yoycol-required",
+      "checked": "2026-12-30",
+      "scope": "General guidance only",
+      "stage": "post-compression",
+      "unit": "MB and px",
+      "exceptions": []
+    },
+    "methods_to_check": {
+      "source": "https://www.yoycol.com/helpcenter/2/48/What-print-files-does-Yoycol-required",
+      "checked": "2026-12-30",
+      "scope": "General guidance only",
+      "stage": "catalog",
+      "unit": "text",
+      "exceptions": []
+    },
+    "route": {
+      "source": "https://www.yoycol.com/helpcenter/2/48/What-print-files-does-Yoycol-required",
+      "checked": "2026-12-30",
+      "scope": "General guidance only",
+      "stage": "catalog",
+      "unit": "text",
+      "exceptions": []
+    }
+  }
+}

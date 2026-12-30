@@ -1,0 +1,36 @@
+{
+  "master": null,
+  "revision": null,
+  "reference_roles": {},
+  "sku": null,
+  "locks": {
+    "silhouette": null,
+    "material": null,
+    "color": null,
+    "trim": null,
+    "artwork": null,
+    "placement": null,
+    "model": null
+  },
+  "frames": [
+    {
+      "file": null,
+      "parent": null,
+      "channel": null,
+      "crop": null,
+      "purpose": null,
+      "lighting": null,
+      "lens": null,
+      "simulation": true,
+      "review": {
+        "text": null,
+        "geometry": null,
+        "texture": null,
+        "anatomy": null,
+        "continuity": null,
+        "safe_zone": null,
+        "credits": null
+      }
+    }
+  ]
+}

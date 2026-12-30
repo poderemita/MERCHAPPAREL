@@ -1,0 +1,82 @@
+{
+  "name": "Fourthwall",
+  "aliases": [],
+  "sources": [
+    "https://help.fourthwall.com/create-and-sell-products/best-practices/artwork-best-practices"
+  ],
+  "scope": "General guidance only. Verify each SKU, variant and placement.",
+  "formats": [
+    "PNG",
+    "JPEG"
+  ],
+  "resolution": "Guideline 150 DPI apparel, 300 for other printed goods.",
+  "color": "sRGB",
+  "background": "PNG for transparency. JPG prints the rectangle.",
+  "limits": null,
+  "methods_to_check": [
+    "DTG",
+    "DTFx",
+    "embroidery",
+    "sublimation",
+    "screen printing"
+  ],
+  "route": "Check Product Designer for each placement and variant. Developer index https://docs.fourthwall.com/llms.txt",
+  "evidence": {
+    "formats": {
+      "source": "https://help.fourthwall.com/create-and-sell-products/best-practices/artwork-best-practices",
+      "checked": "2026-12-30",
+      "scope": "General guidance only",
+      "stage": "export",
+      "unit": "text",
+      "exceptions": []
+    },
+    "resolution": {
+      "source": "https://help.fourthwall.com/create-and-sell-products/best-practices/artwork-best-practices",
+      "checked": "2026-12-30",
+      "scope": "General guidance only",
+      "stage": "export",
+      "unit": "DPI",
+      "exceptions": []
+    },
+    "color": {
+      "source": "https://help.fourthwall.com/create-and-sell-products/best-practices/artwork-best-practices",
+      "checked": "2026-12-30",
+      "scope": "General guidance only",
+      "stage": "export",
+      "unit": "text",
+      "exceptions": []
+    },
+    "background": {
+      "source": "https://help.fourthwall.com/create-and-sell-products/best-practices/artwork-best-practices",
+      "checked": "2026-12-30",
+      "scope": "General guidance only",
+      "stage": "export",
+      "unit": "text",
+      "exceptions": []
+    },
+    "limits": {
+      "source": "https://help.fourthwall.com/create-and-sell-products/best-practices/artwork-best-practices",
+      "checked": "2026-12-30",
+      "scope": "Unknown, verify per product",
+      "stage": "library",
+      "unit": "MB and px",
+      "exceptions": []
+    },
+    "methods_to_check": {
+      "source": "https://help.fourthwall.com/create-and-sell-products/best-practices/artwork-best-practices",
+      "checked": "2026-12-30",
+      "scope": "General guidance only",
+      "stage": "catalog",
+      "unit": "text",
+      "exceptions": []
+    },
+    "route": {
+      "source": "https://help.fourthwall.com/create-and-sell-products/best-practices/artwork-best-practices",
+      "checked": "2026-12-30",
+      "scope": "General guidance only",
+      "stage": "catalog",
+      "unit": "text",
+      "exceptions": []
+    }
+  }
+}

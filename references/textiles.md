@@ -1,0 +1,3 @@
+# Material assessment
+
+Compare fiber percentages by color, knit or weave, weight and units, finish, stretch direction and recovery, lining, opacity, seams, fasteners and care. Link each observation to its chart, photo, supplier claim or sample. Never infer hand, breathability, abrasion resistance or shrinkage solely from weight. For uniforms evaluate movement, layering, wear cycle, laundering and climate. Keep protective performance unverified without applicable documentation. For samples record before/after measurements, conditions, twist, pilling, print adhesion and color transfer. Map only visible properties into the photo brief.

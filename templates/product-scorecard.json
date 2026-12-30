@@ -1,0 +1,28 @@
+{
+  "supplier": null,
+  "sku": null,
+  "market": null,
+  "variant": null,
+  "method": null,
+  "placement": null,
+  "compatibility": "UNKNOWN",
+  "evidence": [
+    {
+      "field": null,
+      "value": null,
+      "unit": null,
+      "source": null,
+      "checked": null,
+      "confidence": "unknown"
+    }
+  ],
+  "scores": {
+    "function": null,
+    "fit": null,
+    "quality": null,
+    "brand": null,
+    "margin": null
+  },
+  "sample": "pending",
+  "limitations": []
+}

@@ -1,0 +1,7 @@
+interface:
+  display_name: "MERCHAPPAREL"
+  short_description: "Design merch, check print files and create campaigns"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#C3FB44"
+  default_prompt: "Use $merchapparel to design a garment for my supplier and prepare its print files and campaign."

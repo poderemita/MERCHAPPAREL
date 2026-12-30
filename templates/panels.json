@@ -1,0 +1,37 @@
+{
+  "supplier": null,
+  "sku": null,
+  "variant": null,
+  "size": null,
+  "method": null,
+  "template": null,
+  "template_revision": null,
+  "art_revision": null,
+  "required": {
+    "front": {
+      "placement": null,
+      "bleed": null,
+      "safe_area": null,
+      "orientation": null,
+      "mirror": null,
+      "continuity": null,
+      "constraints": {
+        "px": null,
+        "inches": null,
+        "dpi": null,
+        "formats": null,
+        "background": null,
+        "profile": null,
+        "mode": null,
+        "max_bytes": null
+      }
+    }
+  },
+  "exports": [
+    {
+      "id": "front",
+      "file": null,
+      "sha256": null
+    }
+  ]
+}

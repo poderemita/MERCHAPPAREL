@@ -1,0 +1,234 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "uniqueItems": true
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^https://[A-Za-z0-9.-]+\\.[A-Za-z]{2,}(/[^\\s?#]*)?$"
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "scope": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "formats": {
+      "anyOf": [
+        {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "resolution": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "color": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "background": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "limits": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "methods_to_check": {
+      "anyOf": [
+        {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "route": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "evidence": {
+      "type": "object",
+      "properties": {
+        "formats": {
+          "$ref": "#/$defs/rule"
+        },
+        "resolution": {
+          "$ref": "#/$defs/rule"
+        },
+        "color": {
+          "$ref": "#/$defs/rule"
+        },
+        "background": {
+          "$ref": "#/$defs/rule"
+        },
+        "limits": {
+          "$ref": "#/$defs/rule"
+        },
+        "methods_to_check": {
+          "$ref": "#/$defs/rule"
+        },
+        "route": {
+          "$ref": "#/$defs/rule"
+        }
+      },
+      "required": [
+        "formats",
+        "resolution",
+        "color",
+        "background",
+        "limits",
+        "methods_to_check",
+        "route"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "name",
+    "aliases",
+    "sources",
+    "scope",
+    "formats",
+    "resolution",
+    "color",
+    "background",
+    "limits",
+    "methods_to_check",
+    "route",
+    "evidence"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "rule": {
+      "type": "object",
+      "properties": {
+        "source": {
+          "type": "string",
+          "pattern": "^https://[A-Za-z0-9.-]+\\.[A-Za-z]{2,}(/[^\\s?#]*)?$"
+        },
+        "checked": {
+          "type": "string",
+          "format": "date"
+        },
+        "scope": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "stage": {
+          "enum": [
+            "designer",
+            "post-compression",
+            "library",
+            "export",
+            "catalog"
+          ]
+        },
+        "unit": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "exceptions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "applies_to": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "override": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "source": {
+                "type": "string",
+                "pattern": "^https://[A-Za-z0-9.-]+\\.[A-Za-z]{2,}(/[^\\s?#]*)?$"
+              },
+              "checked": {
+                "type": "string",
+                "format": "date"
+              }
+            },
+            "required": [
+              "applies_to",
+              "override",
+              "source",
+              "checked"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "source",
+        "checked",
+        "scope",
+        "stage",
+        "unit",
+        "exceptions"
+      ],
+      "additionalProperties": false
+    }
+  }
+}
