@@ -3,7 +3,7 @@
   "sha256": {
     ".gitattributes": "23302dd90b8bb74b44d365fafef8df20f809b61cb347023951ecf60a88a29651",
     ".gitignore": "62310701e1346c3352cb35840d2fa5c761ab7c4c279c85bd78372ff20a5b23bf",
-    "README.md": "d907b263b74c673b87479b74fd856b6169dcdbb9e0afc62d21fe5b3517de9aea",
+    "README.md": "54eaa5ce82183a6af2b862db4d31f6c5a44a5e1340e043430af53f17c011ae35",
     "SKILL.md": "be9ed5896561d4597e86f80c4def0543e55435ca99cf138def2ef4a79d434cc6",
     "agents/openai.yaml": "bec5e1557f906b6dcb8d2ebcef53bef03e3d72071e2bd38afc4990816c550bd8",
     "assets/icon-24.png": "5b00c9bf0be0cbeeb275ee6b1f8166e361c14260ea2699e2d46343aadc80621c",
